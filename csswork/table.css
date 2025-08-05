@@ -1,0 +1,6 @@
+table,th,td{
+    border: 5px black solid;
+    border-collapse: collapse;
+    padding: 10px;
+    text-align: center;
+}

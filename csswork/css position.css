@@ -1,0 +1,47 @@
+.container{
+    border: 2px solid;
+    height: 330px;
+    width: 300px;
+    margin: auto;
+    position: relative;
+}
+.div1{
+    height: 50px;
+    width: 50px;
+    background-color: brown;
+    margin: 5px;
+    /* position: static;
+    top: 30px;
+    left: 30px; */
+    /* position: relative;
+    top: 55px;
+    left: 100px; */
+    position: absolute;
+    top: 50px;
+    left: 100px;
+}
+.div2{
+    height: 50px;
+    width: 50px;
+    background-color: blue;
+    margin: 5px;
+}
+.div3{
+    height: 50px;
+    width: 50px;
+    background-color: blueviolet;
+    margin: 5px;
+    position: fixed;
+    top: 100px;
+    left: 200px;
+}
+.div4{
+    height: 50px;
+    width: 50px;
+    background-color: chartreuse;
+    margin: 5px;
+}
+h3{
+    position: sticky;
+    top: 0px;
+}

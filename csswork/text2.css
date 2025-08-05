@@ -1,0 +1,32 @@
+.container{
+    background-color: cornsilk;
+    height: 500px;
+    
+
+}
+
+
+
+
+.main{
+    display: flex;
+    justify-content:space-between;
+}
+.main{
+    list-style-type: none;
+}
+.main2{
+    text-align: center;
+    margin-top: 15%;
+}
+a{
+    text-decoration: none;
+    margin: 30px;
+}
+/* div{
+    height: 100px;
+    width: 600px;
+    background: url(https://images.unsplash.com/photo-1489875347897-49f64b51c1f8?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    background-repeat: no-repeat;
+    background-size:over ;
+} */

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .flex-container{
+            height: 300px;
+            width: 300px;
+            margin: auto;
+            border: 1px solid black;
+        }
+        .one{
+            height: 100px;
+            width: 100px;
+            margin: 5px;
+            background-color: aqua;
+        }
+        .two{
+            height: 100px;
+            width: 100px;
+            margin: 5px;
+            background-color: beige;
+            position: relative;
+            top: 100px;
+            z-index: 1;
+            
+        }
+        .three{
+            height: 100px;
+            width: 100px;
+            margin: 5px;
+            background-color: blue;
+        }
+    </style>
+</head>
+<body>
+    <div class="flex-container">
+        <div class="one"></div>
+        <div class="two"></div>
+        <div class="three"></div>
+
+
+    </div>
+</body>
+</html>

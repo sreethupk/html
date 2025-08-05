@@ -1,0 +1,16 @@
+.container{
+    background-color: black;
+}
+.div{
+    display: flex;
+    justify-content: space-between;
+    color: bisque;
+    padding: 10px;
+    align-items: center;
+}
+.main{
+    list-style-type: none;
+    margin: 10px 15px;
+    font-size: 40px;
+    text-decoration: non;
+}

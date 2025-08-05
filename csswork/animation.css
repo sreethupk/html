@@ -1,0 +1,61 @@
+body{
+    background-color: brown;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.ball {
+    width: 70px;
+    height: 70px;
+    background-color: blue;
+    border-radius: 50%;
+    position: relative;
+    animation: square;
+    animation-timing-function: ease-out;
+    animation-timing-function: ease-in;
+    animation-timing-function: ease-in-out;
+    animation: bounce 1s infinite alternate;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-delay: 2s;
+    animation-direction: reverse;
+    animation-direction: alternate-reverse;
+}
+
+@keyframes square{
+    0%
+{
+    background-color: yellow;
+    top: 0px;
+    left: 0px;
+    border-radius: 0px;
+} 
+
+   25%
+   {
+    background-color: blue;
+    top: 0px;
+    left: 400px;
+    border-radius: 50px;
+   }
+
+50%
+{
+    background-color: violet;
+    top: 400px;
+    left: 400px;
+}  
+    75%
+    {
+        background-color: brown;
+        top: 400px;
+        left: 0px;
+    } 
+    100%
+{
+    background-color: chocolate;
+    left: 0px;
+    top: 0px;
+}   
+}

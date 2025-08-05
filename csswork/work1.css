@@ -1,0 +1,68 @@
+/* .container{
+    background-color: blanchedalmond;
+    height: 700px;
+}
+.main{
+    display: flex;
+    justify-content: space-between;
+
+}
+.main{
+   list-style-type: none; 
+}
+
+
+a{
+    text-decoration: none;
+    margin: 5%;
+    color: black;
+}
+.main2{
+    text-decoration: none;
+    margin: 5px;
+    color: black;
+    display: flex;
+}
+span{
+    color: red;
+} */
+
+.container{
+    background: url(https://img.freepik.com/free-vector/abstract-blue-light-pipe-speed-zoom-black-background-technology_1142-9530.jpg?semt=ais_hybrid&w=740);
+    height: 500vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding-top: 35px;
+    padding-left: 8%;
+    padding-right: 8%;
+
+}
+.div{
+    display: flex;
+    justify-content: space-between;
+    color: aliceblue;
+    padding: 10px;
+    align-items: center;
+    justify-content: space-between;
+}
+.main{
+    
+    list-style: none;
+    margin: 10px 15px;
+    font-size: 40px;
+    text-decoration: none;
+}
+a{
+    text-decoration: none;
+    margin: 10px;
+    color: aliceblue;
+}
+span{
+    color: red;
+}
+.main3{
+    border:10px;
+    padding:5px;
+    text-decoration: none;
+}
+

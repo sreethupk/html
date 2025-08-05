@@ -1,0 +1,156 @@
+
+    
+    
+
+a{
+    text-decoration: none;
+}
+
+.item1{
+    font-size: larger;
+    font-style: oblique;
+
+}
+
+.item2{
+    display: flex;
+    font-size: larger;
+    gap: 20px;
+    
+}
+
+h1{
+    font-size: 70px;
+    margin-left: 20px;
+    position: relative;
+    top: 60px;
+}
+
+h2{
+    font-size: 70px;
+    margin-left: 20px
+}
+
+
+
+
+
+button{
+    background-color: rgb(25, 81, 81);
+    border: none;
+    font-size: 40px;
+    color: white;
+
+    border-radius: 20px;
+    margin-left:20px ;
+    
+}
+
+h3{
+    font-size: 30px;
+    color: black;
+    margin-left: 20px;
+    position: relative;
+    top: 30px;
+}
+
+p{
+    display: flex;
+    margin-left: 20px;
+    font-size: 20px;
+    font-style: italic;
+    
+}
+
+.grid-container{
+    display: flex;
+}
+
+.grid{
+
+     display: flex;
+    margin-left: 20px;
+    
+}
+
+a:hover{
+    color: orange;
+}
+
+.grid-container{
+    display: grid;
+    
+}
+
+
+.grids{
+    
+    height: 800px;
+    width:900px ;
+    border-radius: 10px;
+    margin-left: 20px;
+    gap: 40px;
+}
+
+h5{
+    font-size: 30px;
+    padding: 200px;
+    background-color:bisque ;
+    position: relative;
+    bottom: 700px;
+    text-align: center;
+}
+header{
+    display: flex;
+    padding: 16px;
+    background: bisque;
+    color: black;
+    justify-content: space-between;
+}
+.menu-select{
+    display: none;
+    margin: auto;
+
+}
+#menu-select{
+    display: none;
+}
+#menu-close{
+    position: absolute;
+    right: 0.5rem;
+    top: 0.5rem;
+}
+#menu-seclect{
+    display: none;
+}
+.mobile-nav{
+    position: fixed;
+    top: 0;
+    right: 0;
+    background: #3f4141;
+    height: 100pv;
+    display: none;
+}
+@media (max-width:1100px){
+    .section{
+        grid-template-columns: auto auto;
+    }
+    .section .box{
+        width: auto;
+        grid-template-columns: auto;
+    }
+}
+@media (max-width:600px){
+    .section .box{
+        grid-template-columns: auto;
+    }
+    .item2{
+        display: none;
+    }
+    .menu-select{
+        display: block;
+    }
+    #menu-select:checked + .mobile-nav{
+        display: block;
+    }
+}

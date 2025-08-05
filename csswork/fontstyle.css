@@ -1,0 +1,15 @@
+@import url(@import url('https://fonts.googleapis.com/css2?family=Libertinus+Mono&family=Manufacturing+Consent&family=Michroma&display=swap'););
+body{
+    background-color: black;
+}
+
+h1{
+    color: brown;
+
+}
+p{
+    color: beige;
+    text-align: center;
+    font-size: xx-large;
+    font-family: font-family: "Manufacturing Consent", system-ui;;
+}
